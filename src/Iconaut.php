@@ -13510,6 +13510,102 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-solid */
     case OutletSolid = 'iconaut:outlet-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-a */
+    case OutletTypeA = 'iconaut:outlet-type-a';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-a-duo */
+    case OutletTypeADuo = 'iconaut:outlet-type-a-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-a-duotone */
+    case OutletTypeADuotone = 'iconaut:outlet-type-a-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-a-solid */
+    case OutletTypeASolid = 'iconaut:outlet-type-a-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-c */
+    case OutletTypeC = 'iconaut:outlet-type-c';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-c-duo */
+    case OutletTypeCDuo = 'iconaut:outlet-type-c-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-c-duotone */
+    case OutletTypeCDuotone = 'iconaut:outlet-type-c-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-c-solid */
+    case OutletTypeCSolid = 'iconaut:outlet-type-c-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-d */
+    case OutletTypeD = 'iconaut:outlet-type-d';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-d-duo */
+    case OutletTypeDDuo = 'iconaut:outlet-type-d-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-d-duotone */
+    case OutletTypeDDuotone = 'iconaut:outlet-type-d-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-d-solid */
+    case OutletTypeDSolid = 'iconaut:outlet-type-d-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-f */
+    case OutletTypeF = 'iconaut:outlet-type-f';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-f-duo */
+    case OutletTypeFDuo = 'iconaut:outlet-type-f-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-f-duotone */
+    case OutletTypeFDuotone = 'iconaut:outlet-type-f-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-f-solid */
+    case OutletTypeFSolid = 'iconaut:outlet-type-f-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-g */
+    case OutletTypeG = 'iconaut:outlet-type-g';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-g-duo */
+    case OutletTypeGDuo = 'iconaut:outlet-type-g-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-g-duotone */
+    case OutletTypeGDuotone = 'iconaut:outlet-type-g-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-g-solid */
+    case OutletTypeGSolid = 'iconaut:outlet-type-g-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-h */
+    case OutletTypeH = 'iconaut:outlet-type-h';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-h-duo */
+    case OutletTypeHDuo = 'iconaut:outlet-type-h-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-h-duotone */
+    case OutletTypeHDuotone = 'iconaut:outlet-type-h-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-h-solid */
+    case OutletTypeHSolid = 'iconaut:outlet-type-h-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-i */
+    case OutletTypeI = 'iconaut:outlet-type-i';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-i-duo */
+    case OutletTypeIDuo = 'iconaut:outlet-type-i-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-i-duotone */
+    case OutletTypeIDuotone = 'iconaut:outlet-type-i-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-i-solid */
+    case OutletTypeISolid = 'iconaut:outlet-type-i-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-j */
+    case OutletTypeJ = 'iconaut:outlet-type-j';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-j-duo */
+    case OutletTypeJDuo = 'iconaut:outlet-type-j-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-j-duotone */
+    case OutletTypeJDuotone = 'iconaut:outlet-type-j-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:outlet-type-j-solid */
+    case OutletTypeJSolid = 'iconaut:outlet-type-j-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:oven */
     case Oven = 'iconaut:oven';
 
