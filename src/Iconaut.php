@@ -670,6 +670,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:anchor-solid */
     case AnchorSolid = 'iconaut:anchor-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:android */
+    case Android = 'iconaut:android';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:android-duo */
+    case AndroidDuo = 'iconaut:android-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:android-duotone */
+    case AndroidDuotone = 'iconaut:android-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:android-solid */
+    case AndroidSolid = 'iconaut:android-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:angle */
     case Angle = 'iconaut:angle';
 
@@ -682,6 +694,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:angle-solid */
     case AngleSolid = 'iconaut:angle-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:angular */
+    case Angular = 'iconaut:angular';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:angular-duo */
+    case AngularDuo = 'iconaut:angular-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:angular-duotone */
+    case AngularDuotone = 'iconaut:angular-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:angular-solid */
+    case AngularSolid = 'iconaut:angular-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:antenna */
     case Antenna = 'iconaut:antenna';
 
@@ -693,6 +717,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:antenna-solid */
     case AntennaSolid = 'iconaut:antenna-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:anthropic */
+    case Anthropic = 'iconaut:anthropic';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:anthropic-duo */
+    case AnthropicDuo = 'iconaut:anthropic-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:anthropic-duotone */
+    case AnthropicDuotone = 'iconaut:anthropic-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:anthropic-solid */
+    case AnthropicSolid = 'iconaut:anthropic-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:aperture */
     case Aperture = 'iconaut:aperture';
@@ -2194,6 +2230,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:before-and-after-solid */
     case BeforeAndAfterSolid = 'iconaut:before-and-after-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:behance */
+    case Behance = 'iconaut:behance';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:behance-duo */
+    case BehanceDuo = 'iconaut:behance-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:behance-duotone */
+    case BehanceDuotone = 'iconaut:behance-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:behance-solid */
+    case BehanceSolid = 'iconaut:behance-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:bell */
     case Bell = 'iconaut:bell';
 
@@ -3517,6 +3565,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:car */
     case Car = 'iconaut:car';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:car-battery */
+    case CarBattery = 'iconaut:car-battery';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:car-battery-duo */
+    case CarBatteryDuo = 'iconaut:car-battery-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:car-battery-duotone */
+    case CarBatteryDuotone = 'iconaut:car-battery-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:car-battery-solid */
+    case CarBatterySolid = 'iconaut:car-battery-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:car-duo */
     case CarDuo = 'iconaut:car-duo';
 
@@ -4318,6 +4378,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:chocolate-bar-solid */
     case ChocolateBarSolid = 'iconaut:chocolate-bar-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:chrome */
+    case Chrome = 'iconaut:chrome';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:chrome-duo */
+    case ChromeDuo = 'iconaut:chrome-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:chrome-duotone */
+    case ChromeDuotone = 'iconaut:chrome-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:chrome-solid */
+    case ChromeSolid = 'iconaut:chrome-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:church */
     case Church = 'iconaut:church';
 
@@ -4942,6 +5014,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:clapperboard-solid */
     case ClapperboardSolid = 'iconaut:clapperboard-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:claude */
+    case Claude = 'iconaut:claude';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:claude-duo */
+    case ClaudeDuo = 'iconaut:claude-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:claude-duotone */
+    case ClaudeDuotone = 'iconaut:claude-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:claude-solid */
+    case ClaudeSolid = 'iconaut:claude-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:clipboard */
     case Clipboard = 'iconaut:clipboard';
 
@@ -5470,6 +5554,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cloud-x-solid */
     case CloudXSolid = 'iconaut:cloud-x-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cloudflare */
+    case Cloudflare = 'iconaut:cloudflare';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cloudflare-duo */
+    case CloudflareDuo = 'iconaut:cloudflare-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cloudflare-duotone */
+    case CloudflareDuotone = 'iconaut:cloudflare-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cloudflare-solid */
+    case CloudflareSolid = 'iconaut:cloudflare-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cloudy */
     case Cloudy = 'iconaut:cloudy';
 
@@ -5553,6 +5649,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:coffee-solid */
     case CoffeeSolid = 'iconaut:coffee-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cohere */
+    case Cohere = 'iconaut:cohere';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cohere-duo */
+    case CohereDuo = 'iconaut:cohere-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cohere-duotone */
+    case CohereDuotone = 'iconaut:cohere-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cohere-solid */
+    case CohereSolid = 'iconaut:cohere-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:coins */
     case Coins = 'iconaut:coins';
@@ -6310,6 +6418,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:database-x-solid */
     case DatabaseXSolid = 'iconaut:database-x-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:deepseek */
+    case Deepseek = 'iconaut:deepseek';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:deepseek-duo */
+    case DeepseekDuo = 'iconaut:deepseek-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:deepseek-duotone */
+    case DeepseekDuotone = 'iconaut:deepseek-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:deepseek-solid */
+    case DeepseekSolid = 'iconaut:deepseek-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:desktop */
     case Desktop = 'iconaut:desktop';
 
@@ -6622,6 +6742,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:dna-solid */
     case DnaSolid = 'iconaut:dna-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:docker */
+    case Docker = 'iconaut:docker';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:docker-duo */
+    case DockerDuo = 'iconaut:docker-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:docker-duotone */
+    case DockerDuotone = 'iconaut:docker-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:docker-solid */
+    case DockerSolid = 'iconaut:docker-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:dog */
     case Dog = 'iconaut:dog';
 
@@ -6741,6 +6873,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:dresser-solid */
     case DresserSolid = 'iconaut:dresser-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:dribbble */
+    case Dribbble = 'iconaut:dribbble';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:dribbble-duo */
+    case DribbbleDuo = 'iconaut:dribbble-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:dribbble-duotone */
+    case DribbbleDuotone = 'iconaut:dribbble-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:dribbble-solid */
+    case DribbbleSolid = 'iconaut:dribbble-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:drill */
     case Drill = 'iconaut:drill';
@@ -7870,6 +8014,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:fire-truck-solid */
     case FireTruckSolid = 'iconaut:fire-truck-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:firefox */
+    case Firefox = 'iconaut:firefox';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:firefox-duo */
+    case FirefoxDuo = 'iconaut:firefox-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:firefox-duotone */
+    case FirefoxDuotone = 'iconaut:firefox-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:firefox-solid */
+    case FirefoxSolid = 'iconaut:firefox-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:fireplace */
     case Fireplace = 'iconaut:fireplace';
 
@@ -7989,6 +8145,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flame-solid */
     case FlameSolid = 'iconaut:flame-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flashcards */
+    case Flashcards = 'iconaut:flashcards';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flashcards-duo */
+    case FlashcardsDuo = 'iconaut:flashcards-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flashcards-duotone */
+    case FlashcardsDuotone = 'iconaut:flashcards-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flashcards-solid */
+    case FlashcardsSolid = 'iconaut:flashcards-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flask */
     case Flask = 'iconaut:flask';
@@ -8193,6 +8361,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flower-solid */
     case FlowerSolid = 'iconaut:flower-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flutter */
+    case Flutter = 'iconaut:flutter';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flutter-duo */
+    case FlutterDuo = 'iconaut:flutter-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flutter-duotone */
+    case FlutterDuotone = 'iconaut:flutter-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:flutter-solid */
+    case FlutterSolid = 'iconaut:flutter-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:focus */
     case Focus = 'iconaut:focus';
@@ -9046,6 +9226,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gem-solid */
     case GemSolid = 'iconaut:gem-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gemini */
+    case Gemini = 'iconaut:gemini';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gemini-duo */
+    case GeminiDuo = 'iconaut:gemini-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gemini-duotone */
+    case GeminiDuotone = 'iconaut:gemini-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gemini-solid */
+    case GeminiSolid = 'iconaut:gemini-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ghost */
     case Ghost = 'iconaut:ghost';
 
@@ -9081,6 +9273,9 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gift-solid */
     case GiftSolid = 'iconaut:gift-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git */
+    case Git = 'iconaut:git';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-branch */
     case GitBranch = 'iconaut:git-branch';
@@ -9130,6 +9325,12 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-compare-solid */
     case GitCompareSolid = 'iconaut:git-compare-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-duo */
+    case GitDuo = 'iconaut:git-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-duotone */
+    case GitDuotone = 'iconaut:git-duotone';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-fork */
     case GitFork = 'iconaut:git-fork';
 
@@ -9178,6 +9379,9 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-pull-request-solid */
     case GitPullRequestSolid = 'iconaut:git-pull-request-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-solid */
+    case GitSolid = 'iconaut:git-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:github */
     case Github = 'iconaut:github';
 
@@ -9189,6 +9393,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:github-solid */
     case GithubSolid = 'iconaut:github-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gitlab */
+    case Gitlab = 'iconaut:gitlab';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gitlab-duo */
+    case GitlabDuo = 'iconaut:gitlab-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gitlab-duotone */
+    case GitlabDuotone = 'iconaut:gitlab-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gitlab-solid */
+    case GitlabSolid = 'iconaut:gitlab-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:globe */
     case Globe = 'iconaut:globe';
@@ -9249,6 +9465,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:goal-solid */
     case GoalSolid = 'iconaut:goal-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:golang */
+    case Golang = 'iconaut:golang';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:golang-duo */
+    case GolangDuo = 'iconaut:golang-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:golang-duotone */
+    case GolangDuotone = 'iconaut:golang-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:golang-solid */
+    case GolangSolid = 'iconaut:golang-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:golf */
     case Golf = 'iconaut:golf';
@@ -9442,6 +9670,30 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:gripper-solid */
     case GripperSolid = 'iconaut:gripper-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok */
+    case Grok = 'iconaut:grok';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok-build */
+    case GrokBuild = 'iconaut:grok-build';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok-build-duo */
+    case GrokBuildDuo = 'iconaut:grok-build-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok-build-duotone */
+    case GrokBuildDuotone = 'iconaut:grok-build-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok-build-solid */
+    case GrokBuildSolid = 'iconaut:grok-build-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok-duo */
+    case GrokDuo = 'iconaut:grok-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok-duotone */
+    case GrokDuotone = 'iconaut:grok-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:grok-solid */
+    case GrokSolid = 'iconaut:grok-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hammer */
     case Hammer = 'iconaut:hammer';
 
@@ -9517,14 +9769,62 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive */
     case HardDrive = 'iconaut:hard-drive';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-alert */
+    case HardDriveAlert = 'iconaut:hard-drive-alert';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-alert-duo */
+    case HardDriveAlertDuo = 'iconaut:hard-drive-alert-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-alert-duotone */
+    case HardDriveAlertDuotone = 'iconaut:hard-drive-alert-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-alert-solid */
+    case HardDriveAlertSolid = 'iconaut:hard-drive-alert-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-check */
+    case HardDriveCheck = 'iconaut:hard-drive-check';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-check-duo */
+    case HardDriveCheckDuo = 'iconaut:hard-drive-check-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-check-duotone */
+    case HardDriveCheckDuotone = 'iconaut:hard-drive-check-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-check-solid */
+    case HardDriveCheckSolid = 'iconaut:hard-drive-check-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-duo */
     case HardDriveDuo = 'iconaut:hard-drive-duo';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-duotone */
     case HardDriveDuotone = 'iconaut:hard-drive-duotone';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-plus */
+    case HardDrivePlus = 'iconaut:hard-drive-plus';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-plus-duo */
+    case HardDrivePlusDuo = 'iconaut:hard-drive-plus-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-plus-duotone */
+    case HardDrivePlusDuotone = 'iconaut:hard-drive-plus-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-plus-solid */
+    case HardDrivePlusSolid = 'iconaut:hard-drive-plus-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-solid */
     case HardDriveSolid = 'iconaut:hard-drive-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-x */
+    case HardDriveX = 'iconaut:hard-drive-x';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-x-duo */
+    case HardDriveXDuo = 'iconaut:hard-drive-x-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-x-duotone */
+    case HardDriveXDuotone = 'iconaut:hard-drive-x-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-drive-x-solid */
+    case HardDriveXSolid = 'iconaut:hard-drive-x-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hard-hat */
     case HardHat = 'iconaut:hard-hat';
@@ -9633,6 +9933,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:heading-solid */
     case HeadingSolid = 'iconaut:heading-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:headlight */
+    case Headlight = 'iconaut:headlight';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:headlight-duo */
+    case HeadlightDuo = 'iconaut:headlight-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:headlight-duotone */
+    case HeadlightDuotone = 'iconaut:headlight-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:headlight-solid */
+    case HeadlightSolid = 'iconaut:headlight-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:headphones */
     case Headphones = 'iconaut:headphones';
@@ -10066,6 +10378,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:hourglass-solid */
     case HourglassSolid = 'iconaut:hourglass-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:house-alert */
+    case HouseAlert = 'iconaut:house-alert';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:house-alert-duo */
+    case HouseAlertDuo = 'iconaut:house-alert-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:house-alert-duotone */
+    case HouseAlertDuotone = 'iconaut:house-alert-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:house-alert-solid */
+    case HouseAlertSolid = 'iconaut:house-alert-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:house-crack */
     case HouseCrack = 'iconaut:house-crack';
 
@@ -10077,6 +10401,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:house-crack-solid */
     case HouseCrackSolid = 'iconaut:house-crack-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:huggingface */
+    case Huggingface = 'iconaut:huggingface';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:huggingface-duo */
+    case HuggingfaceDuo = 'iconaut:huggingface-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:huggingface-duotone */
+    case HuggingfaceDuotone = 'iconaut:huggingface-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:huggingface-solid */
+    case HuggingfaceSolid = 'iconaut:huggingface-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ice-cream */
     case IceCream = 'iconaut:ice-cream';
@@ -10438,6 +10774,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:instagram-solid */
     case InstagramSolid = 'iconaut:instagram-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:intercom */
+    case Intercom = 'iconaut:intercom';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:intercom-duo */
+    case IntercomDuo = 'iconaut:intercom-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:intercom-duotone */
+    case IntercomDuotone = 'iconaut:intercom-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:intercom-solid */
+    case IntercomSolid = 'iconaut:intercom-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:intersect */
     case Intersect = 'iconaut:intersect';
 
@@ -10509,6 +10857,42 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:iv-bag-solid */
     case IvBagSolid = 'iconaut:iv-bag-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:java */
+    case Java = 'iconaut:java';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:java-duo */
+    case JavaDuo = 'iconaut:java-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:java-duotone */
+    case JavaDuotone = 'iconaut:java-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:java-solid */
+    case JavaSolid = 'iconaut:java-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:javascript */
+    case Javascript = 'iconaut:javascript';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:javascript-duo */
+    case JavascriptDuo = 'iconaut:javascript-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:javascript-duotone */
+    case JavascriptDuotone = 'iconaut:javascript-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:javascript-solid */
+    case JavascriptSolid = 'iconaut:javascript-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:jira */
+    case Jira = 'iconaut:jira';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:jira-duo */
+    case JiraDuo = 'iconaut:jira-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:jira-duotone */
+    case JiraDuotone = 'iconaut:jira-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:jira-solid */
+    case JiraSolid = 'iconaut:jira-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:joystick */
     case Joystick = 'iconaut:joystick';
@@ -10629,6 +11013,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:keyboard-solid */
     case KeyboardSolid = 'iconaut:keyboard-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:kubernetes */
+    case Kubernetes = 'iconaut:kubernetes';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:kubernetes-duo */
+    case KubernetesDuo = 'iconaut:kubernetes-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:kubernetes-duotone */
+    case KubernetesDuotone = 'iconaut:kubernetes-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:kubernetes-solid */
+    case KubernetesSolid = 'iconaut:kubernetes-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ladder */
     case Ladder = 'iconaut:ladder';
@@ -11217,6 +11613,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:linkedin-solid */
     case LinkedinSolid = 'iconaut:linkedin-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:linux */
+    case Linux = 'iconaut:linux';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:linux-duo */
+    case LinuxDuo = 'iconaut:linux-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:linux-duotone */
+    case LinuxDuotone = 'iconaut:linux-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:linux-solid */
+    case LinuxSolid = 'iconaut:linux-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:list */
     case List = 'iconaut:list';
@@ -11986,6 +12394,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:martini-solid */
     case MartiniSolid = 'iconaut:martini-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mastercard */
+    case Mastercard = 'iconaut:mastercard';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mastercard-duo */
+    case MastercardDuo = 'iconaut:mastercard-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mastercard-duotone */
+    case MastercardDuotone = 'iconaut:mastercard-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mastercard-solid */
+    case MastercardSolid = 'iconaut:mastercard-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mastodon */
     case Mastodon = 'iconaut:mastodon';
 
@@ -12607,6 +13027,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-duotone */
     case MicDuotone = 'iconaut:mic-duotone';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-off */
+    case MicOff = 'iconaut:mic-off';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-off-duo */
+    case MicOffDuo = 'iconaut:mic-off-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-off-duotone */
+    case MicOffDuotone = 'iconaut:mic-off-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-off-solid */
+    case MicOffSolid = 'iconaut:mic-off-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-solid */
     case MicSolid = 'iconaut:mic-solid';
 
@@ -12622,6 +13054,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:microscope-solid */
     case MicroscopeSolid = 'iconaut:microscope-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:microsoft-edge */
+    case MicrosoftEdge = 'iconaut:microsoft-edge';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:microsoft-edge-duo */
+    case MicrosoftEdgeDuo = 'iconaut:microsoft-edge-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:microsoft-edge-duotone */
+    case MicrosoftEdgeDuotone = 'iconaut:microsoft-edge-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:microsoft-edge-solid */
+    case MicrosoftEdgeSolid = 'iconaut:microsoft-edge-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:microwave */
     case Microwave = 'iconaut:microwave';
 
@@ -12633,6 +13077,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:microwave-solid */
     case MicrowaveSolid = 'iconaut:microwave-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:midjourney */
+    case Midjourney = 'iconaut:midjourney';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:midjourney-duo */
+    case MidjourneyDuo = 'iconaut:midjourney-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:midjourney-duotone */
+    case MidjourneyDuotone = 'iconaut:midjourney-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:midjourney-solid */
+    case MidjourneySolid = 'iconaut:midjourney-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:milestone */
     case Milestone = 'iconaut:milestone';
@@ -12718,6 +13174,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mirror-solid */
     case MirrorSolid = 'iconaut:mirror-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mistral */
+    case Mistral = 'iconaut:mistral';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mistral-duo */
+    case MistralDuo = 'iconaut:mistral-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mistral-duotone */
+    case MistralDuotone = 'iconaut:mistral-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mistral-solid */
+    case MistralSolid = 'iconaut:mistral-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:money-bag */
     case MoneyBag = 'iconaut:money-bag';
 
@@ -12729,6 +13197,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:money-bag-solid */
     case MoneyBagSolid = 'iconaut:money-bag-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mongodb */
+    case Mongodb = 'iconaut:mongodb';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mongodb-duo */
+    case MongodbDuo = 'iconaut:mongodb-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mongodb-duotone */
+    case MongodbDuotone = 'iconaut:mongodb-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mongodb-solid */
+    case MongodbSolid = 'iconaut:mongodb-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:monitor-activity */
     case MonitorActivity = 'iconaut:monitor-activity';
@@ -12982,6 +13462,30 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moon-star-solid */
     case MoonStarSolid = 'iconaut:moon-star-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonrise */
+    case Moonrise = 'iconaut:moonrise';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonrise-duo */
+    case MoonriseDuo = 'iconaut:moonrise-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonrise-duotone */
+    case MoonriseDuotone = 'iconaut:moonrise-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonrise-solid */
+    case MoonriseSolid = 'iconaut:moonrise-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonset */
+    case Moonset = 'iconaut:moonset';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonset-duo */
+    case MoonsetDuo = 'iconaut:moonset-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonset-duotone */
+    case MoonsetDuotone = 'iconaut:moonset-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:moonset-solid */
+    case MoonsetSolid = 'iconaut:moonset-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:more-horizontal */
     case MoreHorizontal = 'iconaut:more-horizontal';
 
@@ -13174,6 +13678,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mustache-solid */
     case MustacheSolid = 'iconaut:mustache-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mysql */
+    case Mysql = 'iconaut:mysql';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mysql-duo */
+    case MysqlDuo = 'iconaut:mysql-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mysql-duotone */
+    case MysqlDuotone = 'iconaut:mysql-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mysql-solid */
+    case MysqlSolid = 'iconaut:mysql-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:navigation */
     case Navigation = 'iconaut:navigation';
 
@@ -13185,6 +13701,30 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:navigation-solid */
     case NavigationSolid = 'iconaut:navigation-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netflix */
+    case Netflix = 'iconaut:netflix';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netflix-duo */
+    case NetflixDuo = 'iconaut:netflix-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netflix-duotone */
+    case NetflixDuotone = 'iconaut:netflix-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netflix-solid */
+    case NetflixSolid = 'iconaut:netflix-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netlify */
+    case Netlify = 'iconaut:netlify';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netlify-duo */
+    case NetlifyDuo = 'iconaut:netlify-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netlify-duotone */
+    case NetlifyDuotone = 'iconaut:netlify-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:netlify-solid */
+    case NetlifySolid = 'iconaut:netlify-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:neural-network */
     case NeuralNetwork = 'iconaut:neural-network';
@@ -13222,6 +13762,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:nightstand-solid */
     case NightstandSolid = 'iconaut:nightstand-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:nodejs */
+    case Nodejs = 'iconaut:nodejs';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:nodejs-duo */
+    case NodejsDuo = 'iconaut:nodejs-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:nodejs-duotone */
+    case NodejsDuotone = 'iconaut:nodejs-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:nodejs-solid */
+    case NodejsSolid = 'iconaut:nodejs-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:nodes-cycle */
     case NodesCycle = 'iconaut:nodes-cycle';
 
@@ -13257,6 +13809,30 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:notebook-solid */
     case NotebookSolid = 'iconaut:notebook-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:notion */
+    case Notion = 'iconaut:notion';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:notion-duo */
+    case NotionDuo = 'iconaut:notion-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:notion-duotone */
+    case NotionDuotone = 'iconaut:notion-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:notion-solid */
+    case NotionSolid = 'iconaut:notion-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:npm */
+    case Npm = 'iconaut:npm';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:npm-duo */
+    case NpmDuo = 'iconaut:npm-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:npm-duotone */
+    case NpmDuotone = 'iconaut:npm-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:npm-solid */
+    case NpmSolid = 'iconaut:npm-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:number-0 */
     case Number_0 = 'iconaut:number-0';
@@ -13450,6 +14026,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:octagon-x-solid */
     case OctagonXSolid = 'iconaut:octagon-x-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ollama */
+    case Ollama = 'iconaut:ollama';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ollama-duo */
+    case OllamaDuo = 'iconaut:ollama-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ollama-duotone */
+    case OllamaDuotone = 'iconaut:ollama-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ollama-solid */
+    case OllamaSolid = 'iconaut:ollama-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:omega */
     case Omega = 'iconaut:omega';
 
@@ -13461,6 +14049,30 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:omega-solid */
     case OmegaSolid = 'iconaut:omega-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:openai */
+    case Openai = 'iconaut:openai';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:openai-duo */
+    case OpenaiDuo = 'iconaut:openai-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:openai-duotone */
+    case OpenaiDuotone = 'iconaut:openai-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:openai-solid */
+    case OpenaiSolid = 'iconaut:openai-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:opera */
+    case Opera = 'iconaut:opera';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:opera-duo */
+    case OperaDuo = 'iconaut:opera-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:opera-duotone */
+    case OperaDuotone = 'iconaut:opera-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:opera-solid */
+    case OperaSolid = 'iconaut:opera-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:option */
     case Option = 'iconaut:option';
@@ -14026,6 +14638,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:paw-solid */
     case PawSolid = 'iconaut:paw-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:paypal */
+    case Paypal = 'iconaut:paypal';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:paypal-duo */
+    case PaypalDuo = 'iconaut:paypal-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:paypal-duotone */
+    case PaypalDuotone = 'iconaut:paypal-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:paypal-solid */
+    case PaypalSolid = 'iconaut:paypal-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:peace-sign */
     case PeaceSign = 'iconaut:peace-sign';
 
@@ -14110,6 +14734,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:percent-solid */
     case PercentSolid = 'iconaut:percent-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:perplexity */
+    case Perplexity = 'iconaut:perplexity';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:perplexity-duo */
+    case PerplexityDuo = 'iconaut:perplexity-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:perplexity-duotone */
+    case PerplexityDuotone = 'iconaut:perplexity-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:perplexity-solid */
+    case PerplexitySolid = 'iconaut:perplexity-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:person-running */
     case PersonRunning = 'iconaut:person-running';
 
@@ -14172,6 +14808,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:phone-call-solid */
     case PhoneCallSolid = 'iconaut:phone-call-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:phone-check */
+    case PhoneCheck = 'iconaut:phone-check';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:phone-check-duo */
+    case PhoneCheckDuo = 'iconaut:phone-check-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:phone-check-duotone */
+    case PhoneCheckDuotone = 'iconaut:phone-check-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:phone-check-solid */
+    case PhoneCheckSolid = 'iconaut:phone-check-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:phone-duo */
     case PhoneDuo = 'iconaut:phone-duo';
@@ -14253,6 +14901,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:phone-vibrate-solid */
     case PhoneVibrateSolid = 'iconaut:phone-vibrate-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:php */
+    case Php = 'iconaut:php';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:php-duo */
+    case PhpDuo = 'iconaut:php-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:php-duotone */
+    case PhpDuotone = 'iconaut:php-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:php-solid */
+    case PhpSolid = 'iconaut:php-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:pi */
     case Pi = 'iconaut:pi';
@@ -14686,6 +15346,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:playlist-solid */
     case PlaylistSolid = 'iconaut:playlist-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:playstation */
+    case Playstation = 'iconaut:playstation';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:playstation-duo */
+    case PlaystationDuo = 'iconaut:playstation-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:playstation-duotone */
+    case PlaystationDuotone = 'iconaut:playstation-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:playstation-solid */
+    case PlaystationSolid = 'iconaut:playstation-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:pliers */
     case Pliers = 'iconaut:pliers';
 
@@ -14890,6 +15562,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:popsicle-solid */
     case PopsicleSolid = 'iconaut:popsicle-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:postgresql */
+    case Postgresql = 'iconaut:postgresql';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:postgresql-duo */
+    case PostgresqlDuo = 'iconaut:postgresql-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:postgresql-duotone */
+    case PostgresqlDuotone = 'iconaut:postgresql-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:postgresql-solid */
+    case PostgresqlSolid = 'iconaut:postgresql-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:pound-sterling */
     case PoundSterling = 'iconaut:pound-sterling';
 
@@ -15022,6 +15706,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:pyramid-solid */
     case PyramidSolid = 'iconaut:pyramid-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:python */
+    case Python = 'iconaut:python';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:python-duo */
+    case PythonDuo = 'iconaut:python-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:python-duotone */
+    case PythonDuotone = 'iconaut:python-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:python-solid */
+    case PythonSolid = 'iconaut:python-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:qr-code */
     case QrCode = 'iconaut:qr-code';
 
@@ -15057,6 +15753,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:quote-solid */
     case QuoteSolid = 'iconaut:quote-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:qwen */
+    case Qwen = 'iconaut:qwen';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:qwen-duo */
+    case QwenDuo = 'iconaut:qwen-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:qwen-duotone */
+    case QwenDuotone = 'iconaut:qwen-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:qwen-solid */
+    case QwenSolid = 'iconaut:qwen-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rabbit */
     case Rabbit = 'iconaut:rabbit';
@@ -15129,6 +15837,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ratio-solid */
     case RatioSolid = 'iconaut:ratio-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:react */
+    case React = 'iconaut:react';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:react-duo */
+    case ReactDuo = 'iconaut:react-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:react-duotone */
+    case ReactDuotone = 'iconaut:react-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:react-solid */
+    case ReactSolid = 'iconaut:react-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:receipt */
     case Receipt = 'iconaut:receipt';
@@ -15345,6 +16065,42 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:reply-solid */
     case ReplySolid = 'iconaut:reply-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-4k */
+    case Resolution_4k = 'iconaut:resolution-4k';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-4k-duo */
+    case Resolution_4kDuo = 'iconaut:resolution-4k-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-4k-duotone */
+    case Resolution_4kDuotone = 'iconaut:resolution-4k-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-4k-solid */
+    case Resolution_4kSolid = 'iconaut:resolution-4k-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-5k */
+    case Resolution_5k = 'iconaut:resolution-5k';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-5k-duo */
+    case Resolution_5kDuo = 'iconaut:resolution-5k-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-5k-duotone */
+    case Resolution_5kDuotone = 'iconaut:resolution-5k-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-5k-solid */
+    case Resolution_5kSolid = 'iconaut:resolution-5k-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-sd */
+    case ResolutionSd = 'iconaut:resolution-sd';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-sd-duo */
+    case ResolutionSdDuo = 'iconaut:resolution-sd-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-sd-duotone */
+    case ResolutionSdDuotone = 'iconaut:resolution-sd-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:resolution-sd-solid */
+    case ResolutionSdSolid = 'iconaut:resolution-sd-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rewind */
     case Rewind = 'iconaut:rewind';
@@ -15597,6 +16353,30 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ruler-solid */
     case RulerSolid = 'iconaut:ruler-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rust */
+    case Rust = 'iconaut:rust';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rust-duo */
+    case RustDuo = 'iconaut:rust-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rust-duotone */
+    case RustDuotone = 'iconaut:rust-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rust-solid */
+    case RustSolid = 'iconaut:rust-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:safari */
+    case Safari = 'iconaut:safari';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:safari-duo */
+    case SafariDuo = 'iconaut:safari-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:safari-duotone */
+    case SafariDuotone = 'iconaut:safari-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:safari-solid */
+    case SafariSolid = 'iconaut:safari-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:safe */
     case Safe = 'iconaut:safe';
@@ -16798,6 +17578,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:skateboard-solid */
     case SkateboardSolid = 'iconaut:skateboard-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sketch-app */
+    case SketchApp = 'iconaut:sketch-app';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sketch-app-duo */
+    case SketchAppDuo = 'iconaut:sketch-app-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sketch-app-duotone */
+    case SketchAppDuotone = 'iconaut:sketch-app-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sketch-app-solid */
+    case SketchAppSolid = 'iconaut:sketch-app-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ski */
     case Ski = 'iconaut:ski';
 
@@ -16833,6 +17625,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:skip-forward-solid */
     case SkipForwardSolid = 'iconaut:skip-forward-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:slack */
+    case Slack = 'iconaut:slack';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:slack-duo */
+    case SlackDuo = 'iconaut:slack-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:slack-duotone */
+    case SlackDuotone = 'iconaut:slack-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:slack-solid */
+    case SlackSolid = 'iconaut:slack-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:slash */
     case Slash = 'iconaut:slash';
@@ -16977,6 +17781,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sort-solid */
     case SortSolid = 'iconaut:sort-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:soundcloud */
+    case Soundcloud = 'iconaut:soundcloud';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:soundcloud-duo */
+    case SoundcloudDuo = 'iconaut:soundcloud-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:soundcloud-duotone */
+    case SoundcloudDuotone = 'iconaut:soundcloud-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:soundcloud-solid */
+    case SoundcloudSolid = 'iconaut:soundcloud-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:soup */
     case Soup = 'iconaut:soup';
@@ -17602,6 +18418,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:square-zap-solid */
     case SquareZapSolid = 'iconaut:square-zap-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stability-ai */
+    case StabilityAi = 'iconaut:stability-ai';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stability-ai-duo */
+    case StabilityAiDuo = 'iconaut:stability-ai-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stability-ai-duotone */
+    case StabilityAiDuotone = 'iconaut:stability-ai-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stability-ai-solid */
+    case StabilityAiSolid = 'iconaut:stability-ai-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs */
     case Stairs = 'iconaut:stairs';
 
@@ -17661,6 +18489,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:star-solid */
     case StarSolid = 'iconaut:star-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:steam */
+    case Steam = 'iconaut:steam';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:steam-duo */
+    case SteamDuo = 'iconaut:steam-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:steam-duotone */
+    case SteamDuotone = 'iconaut:steam-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:steam-solid */
+    case SteamSolid = 'iconaut:steam-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:steam-train */
     case SteamTrain = 'iconaut:steam-train';
@@ -17782,6 +18622,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:strawberry-solid */
     case StrawberrySolid = 'iconaut:strawberry-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stream */
+    case Stream = 'iconaut:stream';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stream-duo */
+    case StreamDuo = 'iconaut:stream-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stream-duotone */
+    case StreamDuotone = 'iconaut:stream-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stream-solid */
+    case StreamSolid = 'iconaut:stream-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:street-lamp */
     case StreetLamp = 'iconaut:street-lamp';
 
@@ -17805,6 +18657,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:strikethrough-solid */
     case StrikethroughSolid = 'iconaut:strikethrough-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stripe */
+    case Stripe = 'iconaut:stripe';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stripe-duo */
+    case StripeDuo = 'iconaut:stripe-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stripe-duotone */
+    case StripeDuotone = 'iconaut:stripe-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stripe-solid */
+    case StripeSolid = 'iconaut:stripe-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stroke-line-join-bevel */
     case StrokeLineJoinBevel = 'iconaut:stroke-line-join-bevel';
@@ -18010,6 +18874,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sunset-solid */
     case SunsetSolid = 'iconaut:sunset-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:supabase */
+    case Supabase = 'iconaut:supabase';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:supabase-duo */
+    case SupabaseDuo = 'iconaut:supabase-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:supabase-duotone */
+    case SupabaseDuotone = 'iconaut:supabase-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:supabase-solid */
+    case SupabaseSolid = 'iconaut:supabase-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:superscript */
     case Superscript = 'iconaut:superscript';
 
@@ -18046,6 +18922,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sushi-solid */
     case SushiSolid = 'iconaut:sushi-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:svelte */
+    case Svelte = 'iconaut:svelte';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:svelte-duo */
+    case SvelteDuo = 'iconaut:svelte-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:svelte-duotone */
+    case SvelteDuotone = 'iconaut:svelte-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:svelte-solid */
+    case SvelteSolid = 'iconaut:svelte-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:swap */
     case Swap = 'iconaut:swap';
 
@@ -18057,6 +18945,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:swap-solid */
     case SwapSolid = 'iconaut:swap-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:swift */
+    case Swift = 'iconaut:swift';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:swift-duo */
+    case SwiftDuo = 'iconaut:swift-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:swift-duotone */
+    case SwiftDuotone = 'iconaut:swift-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:swift-solid */
+    case SwiftSolid = 'iconaut:swift-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:swimmer */
     case Swimmer = 'iconaut:swimmer';
@@ -18430,6 +19330,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:terminal-solid */
     case TerminalSolid = 'iconaut:terminal-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:terraform */
+    case Terraform = 'iconaut:terraform';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:terraform-duo */
+    case TerraformDuo = 'iconaut:terraform-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:terraform-duotone */
+    case TerraformDuotone = 'iconaut:terraform-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:terraform-solid */
+    case TerraformSolid = 'iconaut:terraform-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:test-tube */
     case TestTube = 'iconaut:test-tube';
 
@@ -18690,6 +19602,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:timer-duotone */
     case TimerDuotone = 'iconaut:timer-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:timer-off */
+    case TimerOff = 'iconaut:timer-off';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:timer-off-duo */
+    case TimerOffDuo = 'iconaut:timer-off-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:timer-off-duotone */
+    case TimerOffDuotone = 'iconaut:timer-off-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:timer-off-solid */
+    case TimerOffSolid = 'iconaut:timer-off-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:timer-solid */
     case TimerSolid = 'iconaut:timer-solid';
@@ -19006,6 +19930,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:trees-solid */
     case TreesSolid = 'iconaut:trees-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:trello */
+    case Trello = 'iconaut:trello';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:trello-duo */
+    case TrelloDuo = 'iconaut:trello-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:trello-duotone */
+    case TrelloDuotone = 'iconaut:trello-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:trello-solid */
+    case TrelloSolid = 'iconaut:trello-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:trending-down */
     case TrendingDown = 'iconaut:trending-down';
 
@@ -19269,6 +20205,30 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:type-vertical-solid */
     case TypeVerticalSolid = 'iconaut:type-vertical-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:typescript */
+    case Typescript = 'iconaut:typescript';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:typescript-duo */
+    case TypescriptDuo = 'iconaut:typescript-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:typescript-duotone */
+    case TypescriptDuotone = 'iconaut:typescript-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:typescript-solid */
+    case TypescriptSolid = 'iconaut:typescript-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ubuntu */
+    case Ubuntu = 'iconaut:ubuntu';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ubuntu-duo */
+    case UbuntuDuo = 'iconaut:ubuntu-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ubuntu-duotone */
+    case UbuntuDuotone = 'iconaut:ubuntu-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ubuntu-solid */
+    case UbuntuSolid = 'iconaut:ubuntu-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:umbrella */
     case Umbrella = 'iconaut:umbrella';
@@ -19726,6 +20686,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:venus-solid */
     case VenusSolid = 'iconaut:venus-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vercel */
+    case Vercel = 'iconaut:vercel';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vercel-duo */
+    case VercelDuo = 'iconaut:vercel-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vercel-duotone */
+    case VercelDuotone = 'iconaut:vercel-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vercel-solid */
+    case VercelSolid = 'iconaut:vercel-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vials */
     case Vials = 'iconaut:vials';
 
@@ -19762,6 +20734,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:video-solid */
     case VideoSolid = 'iconaut:video-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vimeo */
+    case Vimeo = 'iconaut:vimeo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vimeo-duo */
+    case VimeoDuo = 'iconaut:vimeo-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vimeo-duotone */
+    case VimeoDuotone = 'iconaut:vimeo-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vimeo-solid */
+    case VimeoSolid = 'iconaut:vimeo-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vine */
     case Vine = 'iconaut:vine';
 
@@ -19797,6 +20781,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:virus-solid */
     case VirusSolid = 'iconaut:virus-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:visa */
+    case Visa = 'iconaut:visa';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:visa-duo */
+    case VisaDuo = 'iconaut:visa-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:visa-duotone */
+    case VisaDuotone = 'iconaut:visa-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:visa-solid */
+    case VisaSolid = 'iconaut:visa-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:voicemail */
     case Voicemail = 'iconaut:voicemail';
@@ -19905,6 +20901,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vr-headset-solid */
     case VrHeadsetSolid = 'iconaut:vr-headset-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vue */
+    case Vue = 'iconaut:vue';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vue-duo */
+    case VueDuo = 'iconaut:vue-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vue-duotone */
+    case VueDuotone = 'iconaut:vue-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:vue-solid */
+    case VueSolid = 'iconaut:vue-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:waffle */
     case Waffle = 'iconaut:waffle';
@@ -20085,6 +21093,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:webcam-solid */
     case WebcamSolid = 'iconaut:webcam-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:webflow */
+    case Webflow = 'iconaut:webflow';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:webflow-duo */
+    case WebflowDuo = 'iconaut:webflow-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:webflow-duotone */
+    case WebflowDuotone = 'iconaut:webflow-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:webflow-solid */
+    case WebflowSolid = 'iconaut:webflow-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:webhook */
     case Webhook = 'iconaut:webhook';
@@ -20338,6 +21358,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:window-solid */
     case WindowSolid = 'iconaut:window-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:windows */
+    case Windows = 'iconaut:windows';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:windows-duo */
+    case WindowsDuo = 'iconaut:windows-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:windows-duotone */
+    case WindowsDuotone = 'iconaut:windows-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:windows-solid */
+    case WindowsSolid = 'iconaut:windows-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:windsock */
     case Windsock = 'iconaut:windsock';
 
@@ -20433,6 +21465,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:x-twitter-solid */
     case XTwitterSolid = 'iconaut:x-twitter-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:xbox */
+    case Xbox = 'iconaut:xbox';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:xbox-duo */
+    case XboxDuo = 'iconaut:xbox-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:xbox-duotone */
+    case XboxDuotone = 'iconaut:xbox-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:xbox-solid */
+    case XboxSolid = 'iconaut:xbox-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:yen */
     case Yen = 'iconaut:yen';
