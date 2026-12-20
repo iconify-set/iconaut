@@ -4633,6 +4633,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circle-divide-solid */
     case CircleDivideSolid = 'iconaut:circle-divide-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circle-dollar-sign-off */
+    case CircleDollarSignOff = 'iconaut:circle-dollar-sign-off';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circle-dollar-sign-off-duo */
+    case CircleDollarSignOffDuo = 'iconaut:circle-dollar-sign-off-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circle-dollar-sign-off-duotone */
+    case CircleDollarSignOffDuotone = 'iconaut:circle-dollar-sign-off-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circle-dollar-sign-off-solid */
+    case CircleDollarSignOffSolid = 'iconaut:circle-dollar-sign-off-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circle-dot */
     case CircleDot = 'iconaut:circle-dot';
 
@@ -5097,6 +5109,78 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-board-solid */
     case CircuitBoardSolid = 'iconaut:circuit-board-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-breaker */
+    case CircuitBreaker = 'iconaut:circuit-breaker';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-breaker-duo */
+    case CircuitBreakerDuo = 'iconaut:circuit-breaker-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-breaker-duotone */
+    case CircuitBreakerDuotone = 'iconaut:circuit-breaker-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-breaker-solid */
+    case CircuitBreakerSolid = 'iconaut:circuit-breaker-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-fuse */
+    case CircuitFuse = 'iconaut:circuit-fuse';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-fuse-duo */
+    case CircuitFuseDuo = 'iconaut:circuit-fuse-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-fuse-duotone */
+    case CircuitFuseDuotone = 'iconaut:circuit-fuse-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-fuse-solid */
+    case CircuitFuseSolid = 'iconaut:circuit-fuse-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-junction */
+    case CircuitJunction = 'iconaut:circuit-junction';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-junction-duo */
+    case CircuitJunctionDuo = 'iconaut:circuit-junction-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-junction-duotone */
+    case CircuitJunctionDuotone = 'iconaut:circuit-junction-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-junction-solid */
+    case CircuitJunctionSolid = 'iconaut:circuit-junction-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-led */
+    case CircuitLed = 'iconaut:circuit-led';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-led-duo */
+    case CircuitLedDuo = 'iconaut:circuit-led-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-led-duotone */
+    case CircuitLedDuotone = 'iconaut:circuit-led-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-led-solid */
+    case CircuitLedSolid = 'iconaut:circuit-led-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-relay */
+    case CircuitRelay = 'iconaut:circuit-relay';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-relay-duo */
+    case CircuitRelayDuo = 'iconaut:circuit-relay-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-relay-duotone */
+    case CircuitRelayDuotone = 'iconaut:circuit-relay-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-relay-solid */
+    case CircuitRelaySolid = 'iconaut:circuit-relay-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-wire-crossing */
+    case CircuitWireCrossing = 'iconaut:circuit-wire-crossing';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-wire-crossing-duo */
+    case CircuitWireCrossingDuo = 'iconaut:circuit-wire-crossing-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-wire-crossing-duotone */
+    case CircuitWireCrossingDuotone = 'iconaut:circuit-wire-crossing-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:circuit-wire-crossing-solid */
+    case CircuitWireCrossingSolid = 'iconaut:circuit-wire-crossing-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:citrus */
     case Citrus = 'iconaut:citrus';
@@ -5950,6 +6034,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:compass-solid */
     case CompassSolid = 'iconaut:compass-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:computer-use-scan */
+    case ComputerUseScan = 'iconaut:computer-use-scan';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:computer-use-scan-duo */
+    case ComputerUseScanDuo = 'iconaut:computer-use-scan-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:computer-use-scan-duotone */
+    case ComputerUseScanDuotone = 'iconaut:computer-use-scan-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:computer-use-scan-solid */
+    case ComputerUseScanSolid = 'iconaut:computer-use-scan-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:cone */
     case Cone = 'iconaut:cone';
 
@@ -6645,6 +6741,30 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:database-x-solid */
     case DatabaseXSolid = 'iconaut:database-x-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-decrease */
+    case DecimalDecrease = 'iconaut:decimal-decrease';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-decrease-duo */
+    case DecimalDecreaseDuo = 'iconaut:decimal-decrease-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-decrease-duotone */
+    case DecimalDecreaseDuotone = 'iconaut:decimal-decrease-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-decrease-solid */
+    case DecimalDecreaseSolid = 'iconaut:decimal-decrease-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-increase */
+    case DecimalIncrease = 'iconaut:decimal-increase';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-increase-duo */
+    case DecimalIncreaseDuo = 'iconaut:decimal-increase-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-increase-duotone */
+    case DecimalIncreaseDuotone = 'iconaut:decimal-increase-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:decimal-increase-solid */
+    case DecimalIncreaseSolid = 'iconaut:decimal-increase-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:deepseek */
     case Deepseek = 'iconaut:deepseek';
@@ -8233,6 +8353,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:filter */
     case Filter = 'iconaut:filter';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:filter-check */
+    case FilterCheck = 'iconaut:filter-check';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:filter-check-duo */
+    case FilterCheckDuo = 'iconaut:filter-check-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:filter-check-duotone */
+    case FilterCheckDuotone = 'iconaut:filter-check-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:filter-check-solid */
+    case FilterCheckSolid = 'iconaut:filter-check-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:filter-duo */
     case FilterDuo = 'iconaut:filter-duo';
 
@@ -8760,6 +8892,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:folder-alert-solid */
     case FolderAlertSolid = 'iconaut:folder-alert-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:folder-box */
+    case FolderBox = 'iconaut:folder-box';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:folder-box-duo */
+    case FolderBoxDuo = 'iconaut:folder-box-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:folder-box-duotone */
+    case FolderBoxDuotone = 'iconaut:folder-box-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:folder-box-solid */
+    case FolderBoxSolid = 'iconaut:folder-box-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:folder-check */
     case FolderCheck = 'iconaut:folder-check';
@@ -9573,6 +9717,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-branch-duotone */
     case GitBranchDuotone = 'iconaut:git-branch-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-branch-off */
+    case GitBranchOff = 'iconaut:git-branch-off';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-branch-off-duo */
+    case GitBranchOffDuo = 'iconaut:git-branch-off-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-branch-off-duotone */
+    case GitBranchOffDuotone = 'iconaut:git-branch-off-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-branch-off-solid */
+    case GitBranchOffSolid = 'iconaut:git-branch-off-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:git-branch-solid */
     case GitBranchSolid = 'iconaut:git-branch-solid';
@@ -13453,6 +13609,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic */
     case Mic = 'iconaut:mic';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-alert */
+    case MicAlert = 'iconaut:mic-alert';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-alert-duo */
+    case MicAlertDuo = 'iconaut:mic-alert-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-alert-duotone */
+    case MicAlertDuotone = 'iconaut:mic-alert-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-alert-solid */
+    case MicAlertSolid = 'iconaut:mic-alert-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:mic-duo */
     case MicDuo = 'iconaut:mic-duo';
 
@@ -16810,6 +16978,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rocking-chair-solid */
     case RockingChairSolid = 'iconaut:rocking-chair-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:room-voice-isolation */
+    case RoomVoiceIsolation = 'iconaut:room-voice-isolation';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:room-voice-isolation-duo */
+    case RoomVoiceIsolationDuo = 'iconaut:room-voice-isolation-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:room-voice-isolation-duotone */
+    case RoomVoiceIsolationDuotone = 'iconaut:room-voice-isolation-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:room-voice-isolation-solid */
+    case RoomVoiceIsolationSolid = 'iconaut:room-voice-isolation-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:rose */
     case Rose = 'iconaut:rose';
 
@@ -17277,6 +17457,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:scooter-solid */
     case ScooterSolid = 'iconaut:scooter-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:screen-awareness */
+    case ScreenAwareness = 'iconaut:screen-awareness';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:screen-awareness-duo */
+    case ScreenAwarenessDuo = 'iconaut:screen-awareness-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:screen-awareness-duotone */
+    case ScreenAwarenessDuotone = 'iconaut:screen-awareness-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:screen-awareness-solid */
+    case ScreenAwarenessSolid = 'iconaut:screen-awareness-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:screen-share */
     case ScreenShare = 'iconaut:screen-share';
@@ -17893,6 +18085,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:shopping-bag-check-solid */
     case ShoppingBagCheckSolid = 'iconaut:shopping-bag-check-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:shopping-bag-clock */
+    case ShoppingBagClock = 'iconaut:shopping-bag-clock';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:shopping-bag-clock-duo */
+    case ShoppingBagClockDuo = 'iconaut:shopping-bag-clock-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:shopping-bag-clock-duotone */
+    case ShoppingBagClockDuotone = 'iconaut:shopping-bag-clock-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:shopping-bag-clock-solid */
+    case ShoppingBagClockSolid = 'iconaut:shopping-bag-clock-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:shopping-bag-duo */
     case ShoppingBagDuo = 'iconaut:shopping-bag-duo';
 
@@ -18450,6 +18654,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sparkle-duotone */
     case SparkleDuotone = 'iconaut:sparkle-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sparkle-off */
+    case SparkleOff = 'iconaut:sparkle-off';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sparkle-off-duo */
+    case SparkleOffDuo = 'iconaut:sparkle-off-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sparkle-off-duotone */
+    case SparkleOffDuotone = 'iconaut:sparkle-off-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sparkle-off-solid */
+    case SparkleOffSolid = 'iconaut:sparkle-off-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:sparkle-solid */
     case SparkleSolid = 'iconaut:sparkle-solid';
@@ -19045,6 +19261,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs */
     case Stairs = 'iconaut:stairs';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-down */
+    case StairsDown = 'iconaut:stairs-down';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-down-duo */
+    case StairsDownDuo = 'iconaut:stairs-down-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-down-duotone */
+    case StairsDownDuotone = 'iconaut:stairs-down-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-down-solid */
+    case StairsDownSolid = 'iconaut:stairs-down-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-duo */
     case StairsDuo = 'iconaut:stairs-duo';
 
@@ -19053,6 +19281,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-solid */
     case StairsSolid = 'iconaut:stairs-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-up */
+    case StairsUp = 'iconaut:stairs-up';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-up-duo */
+    case StairsUpDuo = 'iconaut:stairs-up-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-up-duotone */
+    case StairsUpDuotone = 'iconaut:stairs-up-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:stairs-up-solid */
+    case StairsUpSolid = 'iconaut:stairs-up-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:star */
     case Star = 'iconaut:star';
@@ -19657,6 +19897,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:table */
     case Table = 'iconaut:table';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:table-dictionary */
+    case TableDictionary = 'iconaut:table-dictionary';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:table-dictionary-duo */
+    case TableDictionaryDuo = 'iconaut:table-dictionary-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:table-dictionary-duotone */
+    case TableDictionaryDuotone = 'iconaut:table-dictionary-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:table-dictionary-solid */
+    case TableDictionarySolid = 'iconaut:table-dictionary-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:table-duo */
     case TableDuo = 'iconaut:table-duo';
 
@@ -20205,6 +20457,30 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:ticket-solid */
     case TicketSolid = 'iconaut:ticket-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-falling */
+    case TideFalling = 'iconaut:tide-falling';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-falling-duo */
+    case TideFallingDuo = 'iconaut:tide-falling-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-falling-duotone */
+    case TideFallingDuotone = 'iconaut:tide-falling-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-falling-solid */
+    case TideFallingSolid = 'iconaut:tide-falling-solid';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-rising */
+    case TideRising = 'iconaut:tide-rising';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-rising-duo */
+    case TideRisingDuo = 'iconaut:tide-rising-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-rising-duotone */
+    case TideRisingDuotone = 'iconaut:tide-rising-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tide-rising-solid */
+    case TideRisingSolid = 'iconaut:tide-rising-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:tiktok */
     case Tiktok = 'iconaut:tiktok';
@@ -21490,6 +21766,18 @@ enum Iconaut: string
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:visa-solid */
     case VisaSolid = 'iconaut:visa-solid';
 
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:voice-isolation */
+    case VoiceIsolation = 'iconaut:voice-isolation';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:voice-isolation-duo */
+    case VoiceIsolationDuo = 'iconaut:voice-isolation-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:voice-isolation-duotone */
+    case VoiceIsolationDuotone = 'iconaut:voice-isolation-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:voice-isolation-solid */
+    case VoiceIsolationSolid = 'iconaut:voice-isolation-solid';
+
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:voice-translate */
     case VoiceTranslate = 'iconaut:voice-translate';
 
@@ -21642,6 +21930,18 @@ enum Iconaut: string
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:wallet-duotone */
     case WalletDuotone = 'iconaut:wallet-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:wallet-off */
+    case WalletOff = 'iconaut:wallet-off';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:wallet-off-duo */
+    case WalletOffDuo = 'iconaut:wallet-off-duo';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:wallet-off-duotone */
+    case WalletOffDuotone = 'iconaut:wallet-off-duotone';
+
+    /** @see https://icones.js.org/collection/iconaut?icon=iconaut:wallet-off-solid */
+    case WalletOffSolid = 'iconaut:wallet-off-solid';
 
     /** @see https://icones.js.org/collection/iconaut?icon=iconaut:wallet-solid */
     case WalletSolid = 'iconaut:wallet-solid';

@@ -49,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `iconaut` |
-| Icons | 7,472 |
+| Icons | 7,572 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [Iconaut](https://github.com/iconaut-design/icons) |
 | License | [MIT](https://github.com/iconaut-design/icons/blob/main/LICENSE) (`MIT`) |
